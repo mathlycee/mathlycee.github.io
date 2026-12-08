@@ -13,7 +13,7 @@ Liste des cours et TDs, téléchargeable en format pdf, de la première année d
 | -  |                                                               | [Devoir libre 1a avec correction](pdfs/1ST/DL1.pdf)       |
 | -  |                                                               | [Devoir libre 1b sans correction](pdfs/1ST/DL1b.pdf)       |
 | 3  | [Barycentre dans le plan](pdfs/1ST/chap3.pdf)                | [TD3](pdfs/1ST/TD3.pdf)  |
-| -  |                                                               | [Devoir libre 2](pdfs/1ST/DL2.pdf)       |
+| -  |                                                               | [Correction du devoir libre 2](pdfs/1ST/Correction_DL2.pdf)       |
 | 4  | [Produit scalaire dans le plan](pdfs/1ST/chap4.pdf)          | TD4                       |
 | -  |                                                               | [Devoir libre 3](pdfs/1ST/DL3.pdf)       |
 | 5  | [Suites numériques](pdfs/1ST/chap5.pdf)                      | TD5                       |
